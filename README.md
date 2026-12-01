@@ -44,7 +44,7 @@ Extension yang dipasang lewat **Load unpacked** tidak diperbarui otomatis oleh C
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
-  <app appid='chnjflodbobmmbeplbgpgkojieeaeeif'>
+  <app appid='imlbmcccbbhdpeeohefnakhdcimmdgob'>
     <updatecheck codebase='URL_FILE_RILIS' version='VERSI' />
   </app>
 </gupdate>
@@ -52,7 +52,7 @@ Extension yang dipasang lewat **Load unpacked** tidak diperbarui otomatis oleh C
 
 | Atribut | Keterangan |
 | --- | --- |
-| `appid` | ID extension (`chnjflodbobmmbeplbgpgkojieeaeeif`). |
+| `appid` | ID extension (`imlbmcccbbhdpeeohefnakhdcimmdgob`). |
 | `codebase` | URL langsung ke file rilis. |
 | `version` | Versi rilis. Harus sama dengan `version` di `manifest.json`. |
 
