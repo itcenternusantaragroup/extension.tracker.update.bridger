@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
+<gupdate xmlns='http://google.com' protocol='2.0'>
   <app appid='chnjflodbobmmbeplbgpgkojieeaeeif'>
-    <updatecheck codebase='https://github.com/itcenternusantaragroup/extension.tracker.update.bridger/raw/refs/heads/main/chromium-extension-v2.0.2.crx' version='1.0' />
+    <updatecheck codebase='https://githubusercontent.com' version='2.0.2' />
   </app>
 </gupdate>
